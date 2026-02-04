@@ -1,0 +1,6 @@
+id=magisk_cron_cli
+name=Magisk Cron CLI Tool
+version=v1.0
+versionCode=1
+author=User
+description=Adds a terminal command 'magisk-cron' to easily schedule scripts from other modules.
